@@ -188,6 +188,6 @@ Ver [docs/TESTING.md](docs/TESTING.md) para más detalles.
 
 ---
 
-**Desarrollado con ❤️ usando Python, Pydantic y pytest**
+**Desarrollado con ❤️ y ⚡️ usando Python, Pydantic y pytest**
 
 _Este sistema demuestra arquitectura limpia, validación apropiada y configuración centralizada. La integración de Pydantic asegura integridad de datos mientras mantiene claridad de código._
